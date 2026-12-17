@@ -71,7 +71,7 @@ In spicy sauce, mixed vegetables with:
 - [x] 89. Beef
 - [ ] 90. Fried fish filet
 - [x] 91. Duck crispy
-- [ ] 92. Baked chicken breast
+- [x] 92. Baked chicken breast
 
 ### Zy Ky Jak Ky courts
 
